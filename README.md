@@ -73,46 +73,41 @@ I'm passionate about technology, programming, and creating useful digital experi
 
 ## 🚀 Featured Projects
 
-### 🌱 SkillBloom – Campus Skill Exchange
+### 🌱 [SkillBloom – Campus Skill Exchange](https://github.com/srcsushmi19-glitch/SkillBloom)
 
-A student-focused platform where university students can share their skills, learn from others, and connect with fellow students.
+A student-focused platform where university students can share skills, discover other students' expertise, and connect through skill exchange.
 
 **Technologies:** PHP, HTML, CSS, JavaScript, MySQL
 
 **Key Features:**
-- Student registration and login.
-- Create and manage personal skills.
-- Search and discover other students' skills.
-- Send and manage skill exchange requests.
+- Student registration and login
+- Personal skill management
+- Search and discover skills
+- Skill exchange requests
+- Student profile management
 
-### 🍽️ Smart Canteen & Food Ordering System
+### 📝 [StickyWall](https://github.com/srcsushmi19-glitch/StickyWall)
 
-A database management project designed to organize food ordering and canteen management processes.
+A web-based sticky notes project created to practise frontend development and build interactive interfaces.
 
-**Technologies:** SQL, PL/SQL
+**Technologies:** HTML, CSS
 
-**Focus Areas:**
-- Relational database design.
-- Database tables and relationships.
-- SQL queries and stored procedures.
+### ✅ [Sticky Wall To-Do List](https://github.com/srcsushmi19-glitch/Sticky-Wall-To-Do-List)
 
-### 🌐 Web Development Practice
+A simple task management project developed while learning JavaScript and frontend programming.
 
-A collection of my learning projects and experiments while exploring HTML, CSS, and JavaScript.
+**Focus:** JavaScript, HTML, CSS
 
-**Focus Areas:**
-- Responsive web page design.
-- DOM manipulation.
-- JavaScript functions and events.
-- Interactive user interfaces.
+### 🔧 [GitPractice](https://github.com/srcsushmi19-glitch/GitPractice)
 
-<p align="center">
-  <i>More projects coming soon. Stay tuned!</i>
-</p>
+A beginner-friendly repository for practising Git, GitHub, and basic web development workflows.
+
+**Technologies:** HTML, CSS, Git, GitHub
 
 ---
 
-<!-- ===================== ACHIEVEMENTS ===================== -->
+*More projects and experiments coming soon!*
+
 
 ## 🏆 Achievements & Activities
 
